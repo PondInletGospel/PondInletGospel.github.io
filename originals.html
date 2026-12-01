@@ -198,6 +198,7 @@
     .lb-link{ color: rgba(255,255,255,.92); text-decoration: none; }
     .lb-link:hover{ text-decoration: underline; }
   </style>
+  <script src="assets/js/analytics.js" defer></script>
 </head>
 
 <body>
@@ -236,13 +237,12 @@
         <h1>Original Images</h1>
         <p>
           Showing image(s) grouped by filename.
-          Click any image to view full size.
+          Tap any image to view it. Use “Open” for the full-size original.
         </p>
       </div>
 
       <div class="sets" id="gallery">
 
-        
         <div class="set">
           <div class="sethead">
             <p class="settitle"><span class="num">001</span> IMG_1731.jpg</p>
@@ -251,8 +251,8 @@
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_1731.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_1731.jpg" data-folder="Original" data-name="IMG_1731.jpg" data-dim="4032×3024">
-                <img src="assets/img/thumbnails/Originals/IMG_1731.jpg" alt="IMG_1731.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_1731.jpg" data-preview="assets/img/previews/Originals/IMG_1731.jpg" data-folder="Original" data-name="IMG_1731.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_1731.jpg" alt="Pond Inlet area photo IMG_1731 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">001<br><span class="gfolder">Original</span><br>IMG_1731.jpg</div>
@@ -261,8 +261,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_1731.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_1731.jpg" data-folder="8.5x11" data-name="IMG_1731.jpg" data-dim="3024×3918">
-                <img src="assets/img/thumbnails/8.5x11/IMG_1731.jpg" alt="IMG_1731.jpg" loading="lazy" decoding="async" width="3024" height="3918">
+                 data-full="assets/img/8.5x11/IMG_1731.jpg" data-preview="assets/img/previews/8.5x11/IMG_1731.jpg" data-folder="8.5x11" data-name="IMG_1731.jpg" data-dim="3024×3918">
+                <img src="assets/img/thumbnails/8.5x11/IMG_1731.jpg" alt="Pond Inlet area photo IMG_1731 (8.5x11)" loading="lazy" decoding="async" width="3024" height="3918">
               </a>
               <figcaption class="gcap">
                 <div class="gname">001<br><span class="gfolder">8.5x11</span><br>IMG_1731.jpg</div>
@@ -271,8 +271,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_1731.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_1731.jpg" data-folder="5x7" data-name="IMG_1731.jpg" data-dim="2880×4032">
-                <img src="assets/img/thumbnails/5x7/IMG_1731.jpg" alt="IMG_1731.jpg" loading="lazy" decoding="async" width="2880" height="4032">
+                 data-full="assets/img/5x7/IMG_1731.jpg" data-preview="assets/img/previews/5x7/IMG_1731.jpg" data-folder="5x7" data-name="IMG_1731.jpg" data-dim="2880×4032">
+                <img src="assets/img/thumbnails/5x7/IMG_1731.jpg" alt="Pond Inlet area photo IMG_1731 (5x7)" loading="lazy" decoding="async" width="2880" height="4032">
               </a>
               <figcaption class="gcap">
                 <div class="gname">001<br><span class="gfolder">5x7</span><br>IMG_1731.jpg</div>
@@ -282,9 +282,45 @@
           </div>
         </div>
 
-        
+        <div class="set">
+          <div class="sethead">
+            <p class="settitle"><span class="num">002</span> IMG_1768.jpg</p>
+            <p class="setmeta">Original • 8.5x11 • 5x7</p>
+          </div>
+          <div class="setgrid">
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_1768.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_1768.jpg" data-preview="assets/img/previews/Originals/IMG_1768.jpg" data-folder="Original" data-name="IMG_1768.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_1768.jpg" alt="Pond Inlet area photo IMG_1768 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">002<br><span class="gfolder">Original</span><br>IMG_1768.jpg</div>
+                <div class="gmeta">4032×3024</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/8.5x11/IMG_1768.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/8.5x11/IMG_1768.jpg" data-preview="assets/img/previews/8.5x11/IMG_1768.jpg" data-folder="8.5x11" data-name="IMG_1768.jpg" data-dim="3909×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_1768.jpg" alt="Pond Inlet area photo IMG_1768 (8.5x11)" loading="lazy" decoding="async" width="3909" height="3024">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">002<br><span class="gfolder">8.5x11</span><br>IMG_1768.jpg</div>
+                <div class="gmeta">3909×3024</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/5x7/IMG_1768.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/5x7/IMG_1768.jpg" data-preview="assets/img/previews/5x7/IMG_1768.jpg" data-folder="5x7" data-name="IMG_1768.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_1768.jpg" alt="Pond Inlet area photo IMG_1768 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">002<br><span class="gfolder">5x7</span><br>IMG_1768.jpg</div>
+                <div class="gmeta">4032×2883</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        
         <div class="set">
           <div class="sethead">
             <p class="settitle"><span class="num">003</span> IMG_1772.jpg</p>
@@ -293,8 +329,8 @@
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_1772.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_1772.jpg" data-folder="Original" data-name="IMG_1772.jpg" data-dim="4032×3024">
-                <img src="assets/img/thumbnails/Originals/IMG_1772.jpg" alt="IMG_1772.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_1772.jpg" data-preview="assets/img/previews/Originals/IMG_1772.jpg" data-folder="Original" data-name="IMG_1772.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_1772.jpg" alt="Pond Inlet area photo IMG_1772 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">003<br><span class="gfolder">Original</span><br>IMG_1772.jpg</div>
@@ -303,8 +339,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_1772.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_1772.jpg" data-folder="8.5x11" data-name="IMG_1772.jpg" data-dim="3909×3020">
-                <img src="assets/img/thumbnails/8.5x11/IMG_1772.jpg" alt="IMG_1772.jpg" loading="lazy" decoding="async" width="3909" height="3020">
+                 data-full="assets/img/8.5x11/IMG_1772.jpg" data-preview="assets/img/previews/8.5x11/IMG_1772.jpg" data-folder="8.5x11" data-name="IMG_1772.jpg" data-dim="3909×3020">
+                <img src="assets/img/thumbnails/8.5x11/IMG_1772.jpg" alt="Pond Inlet area photo IMG_1772 (8.5x11)" loading="lazy" decoding="async" width="3909" height="3020">
               </a>
               <figcaption class="gcap">
                 <div class="gname">003<br><span class="gfolder">8.5x11</span><br>IMG_1772.jpg</div>
@@ -313,8 +349,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_1772.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_1772.jpg" data-folder="5x7" data-name="IMG_1772.jpg" data-dim="4032×2882">
-                <img src="assets/img/thumbnails/5x7/IMG_1772.jpg" alt="IMG_1772.jpg" loading="lazy" decoding="async" width="4032" height="2882">
+                 data-full="assets/img/5x7/IMG_1772.jpg" data-preview="assets/img/previews/5x7/IMG_1772.jpg" data-folder="5x7" data-name="IMG_1772.jpg" data-dim="4032×2882">
+                <img src="assets/img/thumbnails/5x7/IMG_1772.jpg" alt="Pond Inlet area photo IMG_1772 (5x7)" loading="lazy" decoding="async" width="4032" height="2882">
               </a>
               <figcaption class="gcap">
                 <div class="gname">003<br><span class="gfolder">5x7</span><br>IMG_1772.jpg</div>
@@ -324,11 +360,84 @@
           </div>
         </div>
 
-        
+        <div class="set">
+          <div class="sethead">
+            <p class="settitle"><span class="num">004</span> IMG_2400.jpg</p>
+            <p class="setmeta">Original • 8.5x11 • 5x7</p>
+          </div>
+          <div class="setgrid">
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_2400.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_2400.jpg" data-preview="assets/img/previews/Originals/IMG_2400.jpg" data-folder="Original" data-name="IMG_2400.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_2400.jpg" alt="Pond Inlet area photo IMG_2400 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">004<br><span class="gfolder">Original</span><br>IMG_2400.jpg</div>
+                <div class="gmeta">4032×3024</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/8.5x11/IMG_2400.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/8.5x11/IMG_2400.jpg" data-preview="assets/img/previews/8.5x11/IMG_2400.jpg" data-folder="8.5x11" data-name="IMG_2400.jpg" data-dim="3024×3918">
+                <img src="assets/img/thumbnails/8.5x11/IMG_2400.jpg" alt="Pond Inlet area photo IMG_2400 (8.5x11)" loading="lazy" decoding="async" width="3024" height="3918">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">004<br><span class="gfolder">8.5x11</span><br>IMG_2400.jpg</div>
+                <div class="gmeta">3024×3918</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/5x7/IMG_2400.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/5x7/IMG_2400.jpg" data-preview="assets/img/previews/5x7/IMG_2400.jpg" data-folder="5x7" data-name="IMG_2400.jpg" data-dim="2875×4032">
+                <img src="assets/img/thumbnails/5x7/IMG_2400.jpg" alt="Pond Inlet area photo IMG_2400 (5x7)" loading="lazy" decoding="async" width="2875" height="4032">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">004<br><span class="gfolder">5x7</span><br>IMG_2400.jpg</div>
+                <div class="gmeta">2875×4032</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        
+        <div class="set">
+          <div class="sethead">
+            <p class="settitle"><span class="num">005</span> IMG_2464.jpg</p>
+            <p class="setmeta">Original • 8.5x11 • 5x7</p>
+          </div>
+          <div class="setgrid">
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_2464.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_2464.jpg" data-preview="assets/img/previews/Originals/IMG_2464.jpg" data-folder="Original" data-name="IMG_2464.jpg" data-dim="3024×4032">
+                <img src="assets/img/thumbnails/Originals/IMG_2464.jpg" alt="Pond Inlet area photo IMG_2464 (Original)" loading="lazy" decoding="async" width="3024" height="4032">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">005<br><span class="gfolder">Original</span><br>IMG_2464.jpg</div>
+                <div class="gmeta">3024×4032</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/8.5x11/IMG_2464.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/8.5x11/IMG_2464.jpg" data-preview="assets/img/previews/8.5x11/IMG_2464.jpg" data-folder="8.5x11" data-name="IMG_2464.jpg" data-dim="3024×3913">
+                <img src="assets/img/thumbnails/8.5x11/IMG_2464.jpg" alt="Pond Inlet area photo IMG_2464 (8.5x11)" loading="lazy" decoding="async" width="3024" height="3913">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">005<br><span class="gfolder">8.5x11</span><br>IMG_2464.jpg</div>
+                <div class="gmeta">3024×3913</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/5x7/IMG_2464.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/5x7/IMG_2464.jpg" data-preview="assets/img/previews/5x7/IMG_2464.jpg" data-folder="5x7" data-name="IMG_2464.jpg" data-dim="2875×4032">
+                <img src="assets/img/thumbnails/5x7/IMG_2464.jpg" alt="Pond Inlet area photo IMG_2464 (5x7)" loading="lazy" decoding="async" width="2875" height="4032">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">005<br><span class="gfolder">5x7</span><br>IMG_2464.jpg</div>
+                <div class="gmeta">2875×4032</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        
         <div class="set">
           <div class="sethead">
             <p class="settitle"><span class="num">006</span> IMG_2856.jpg</p>
@@ -337,8 +446,8 @@
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_2856.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_2856.jpg" data-folder="Original" data-name="IMG_2856.jpg" data-dim="4032×3024">
-                <img src="assets/img/thumbnails/Originals/IMG_2856.jpg" alt="IMG_2856.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_2856.jpg" data-preview="assets/img/previews/Originals/IMG_2856.jpg" data-folder="Original" data-name="IMG_2856.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_2856.jpg" alt="Pond Inlet area photo IMG_2856 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">006<br><span class="gfolder">Original</span><br>IMG_2856.jpg</div>
@@ -347,8 +456,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_2856.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_2856.jpg" data-folder="8.5x11" data-name="IMG_2856.jpg" data-dim="3909×3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_2856.jpg" alt="IMG_2856.jpg" loading="lazy" decoding="async" width="3909" height="3024">
+                 data-full="assets/img/8.5x11/IMG_2856.jpg" data-preview="assets/img/previews/8.5x11/IMG_2856.jpg" data-folder="8.5x11" data-name="IMG_2856.jpg" data-dim="3909×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_2856.jpg" alt="Pond Inlet area photo IMG_2856 (8.5x11)" loading="lazy" decoding="async" width="3909" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">006<br><span class="gfolder">8.5x11</span><br>IMG_2856.jpg</div>
@@ -357,8 +466,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_2856.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_2856.jpg" data-folder="5x7" data-name="IMG_2856.jpg" data-dim="4032×2883">
-                <img src="assets/img/thumbnails/5x7/IMG_2856.jpg" alt="IMG_2856.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_2856.jpg" data-preview="assets/img/previews/5x7/IMG_2856.jpg" data-folder="5x7" data-name="IMG_2856.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_2856.jpg" alt="Pond Inlet area photo IMG_2856 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
               </a>
               <figcaption class="gcap">
                 <div class="gname">006<br><span class="gfolder">5x7</span><br>IMG_2856.jpg</div>
@@ -368,11 +477,84 @@
           </div>
         </div>
 
-        
+        <div class="set">
+          <div class="sethead">
+            <p class="settitle"><span class="num">007</span> IMG_3197.jpg</p>
+            <p class="setmeta">Original • 8.5x11 • 5x7</p>
+          </div>
+          <div class="setgrid">
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_3197.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_3197.jpg" data-preview="assets/img/previews/Originals/IMG_3197.jpg" data-folder="Original" data-name="IMG_3197.jpg" data-dim="2277×1290">
+                <img src="assets/img/thumbnails/Originals/IMG_3197.jpg" alt="Pond Inlet area photo IMG_3197 (Original)" loading="lazy" decoding="async" width="2277" height="1290">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">007<br><span class="gfolder">Original</span><br>IMG_3197.jpg</div>
+                <div class="gmeta">2277×1290</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/8.5x11/IMG_3197.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/8.5x11/IMG_3197.jpg" data-preview="assets/img/previews/8.5x11/IMG_3197.jpg" data-folder="8.5x11" data-name="IMG_3197.jpg" data-dim="1668×1288">
+                <img src="assets/img/thumbnails/8.5x11/IMG_3197.jpg" alt="Pond Inlet area photo IMG_3197 (8.5x11)" loading="lazy" decoding="async" width="1668" height="1288">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">007<br><span class="gfolder">8.5x11</span><br>IMG_3197.jpg</div>
+                <div class="gmeta">1668×1288</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/5x7/IMG_3197.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/5x7/IMG_3197.jpg" data-preview="assets/img/previews/5x7/IMG_3197.jpg" data-folder="5x7" data-name="IMG_3197.jpg" data-dim="1804×1290">
+                <img src="assets/img/thumbnails/5x7/IMG_3197.jpg" alt="Pond Inlet area photo IMG_3197 (5x7)" loading="lazy" decoding="async" width="1804" height="1290">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">007<br><span class="gfolder">5x7</span><br>IMG_3197.jpg</div>
+                <div class="gmeta">1804×1290</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        
+        <div class="set">
+          <div class="sethead">
+            <p class="settitle"><span class="num">008</span> IMG_4761.jpg</p>
+            <p class="setmeta">Original • 8.5x11 • 5x7</p>
+          </div>
+          <div class="setgrid">
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_4761.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_4761.jpg" data-preview="assets/img/previews/Originals/IMG_4761.jpg" data-folder="Original" data-name="IMG_4761.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_4761.jpg" alt="Pond Inlet area photo IMG_4761 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">008<br><span class="gfolder">Original</span><br>IMG_4761.jpg</div>
+                <div class="gmeta">4032×3024</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/8.5x11/IMG_4761.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/8.5x11/IMG_4761.jpg" data-preview="assets/img/previews/8.5x11/IMG_4761.jpg" data-folder="8.5x11" data-name="IMG_4761.jpg" data-dim="3024×3913">
+                <img src="assets/img/thumbnails/8.5x11/IMG_4761.jpg" alt="Pond Inlet area photo IMG_4761 (8.5x11)" loading="lazy" decoding="async" width="3024" height="3913">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">008<br><span class="gfolder">8.5x11</span><br>IMG_4761.jpg</div>
+                <div class="gmeta">3024×3913</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/5x7/IMG_4761.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/5x7/IMG_4761.jpg" data-preview="assets/img/previews/5x7/IMG_4761.jpg" data-folder="5x7" data-name="IMG_4761.jpg" data-dim="2875×4032">
+                <img src="assets/img/thumbnails/5x7/IMG_4761.jpg" alt="Pond Inlet area photo IMG_4761 (5x7)" loading="lazy" decoding="async" width="2875" height="4032">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">008<br><span class="gfolder">5x7</span><br>IMG_4761.jpg</div>
+                <div class="gmeta">2875×4032</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        
         <div class="set">
           <div class="sethead">
             <p class="settitle"><span class="num">009</span> IMG_4762.jpg</p>
@@ -381,8 +563,8 @@
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_4762.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_4762.jpg" data-folder="Original" data-name="IMG_4762.jpg" data-dim="4032×3024">
-                <img src="assets/img/thumbnails/Originals/IMG_4762.jpg" alt="IMG_4762.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_4762.jpg" data-preview="assets/img/previews/Originals/IMG_4762.jpg" data-folder="Original" data-name="IMG_4762.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_4762.jpg" alt="Pond Inlet area photo IMG_4762 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">009<br><span class="gfolder">Original</span><br>IMG_4762.jpg</div>
@@ -391,8 +573,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_4762.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_4762.jpg" data-folder="8.5x11" data-name="IMG_4762.jpg" data-dim="3024×3913">
-                <img src="assets/img/thumbnails/8.5x11/IMG_4762.jpg" alt="IMG_4762.jpg" loading="lazy" decoding="async" width="3024" height="3913">
+                 data-full="assets/img/8.5x11/IMG_4762.jpg" data-preview="assets/img/previews/8.5x11/IMG_4762.jpg" data-folder="8.5x11" data-name="IMG_4762.jpg" data-dim="3024×3913">
+                <img src="assets/img/thumbnails/8.5x11/IMG_4762.jpg" alt="Pond Inlet area photo IMG_4762 (8.5x11)" loading="lazy" decoding="async" width="3024" height="3913">
               </a>
               <figcaption class="gcap">
                 <div class="gname">009<br><span class="gfolder">8.5x11</span><br>IMG_4762.jpg</div>
@@ -401,8 +583,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_4762.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_4762.jpg" data-folder="5x7" data-name="IMG_4762.jpg" data-dim="2876×4032">
-                <img src="assets/img/thumbnails/5x7/IMG_4762.jpg" alt="IMG_4762.jpg" loading="lazy" decoding="async" width="2876" height="4032">
+                 data-full="assets/img/5x7/IMG_4762.jpg" data-preview="assets/img/previews/5x7/IMG_4762.jpg" data-folder="5x7" data-name="IMG_4762.jpg" data-dim="2876×4032">
+                <img src="assets/img/thumbnails/5x7/IMG_4762.jpg" alt="Pond Inlet area photo IMG_4762 (5x7)" loading="lazy" decoding="async" width="2876" height="4032">
               </a>
               <figcaption class="gcap">
                 <div class="gname">009<br><span class="gfolder">5x7</span><br>IMG_4762.jpg</div>
@@ -412,18 +594,26 @@
           </div>
         </div>
 
-        
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">010</span> IMG_2466.MOV</p>
+            <p class="settitle"><span class="num">010</span> IMG_2466_exported.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
-            
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_2466_exported.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_2466_exported.jpg" data-preview="assets/img/previews/Originals/IMG_2466_exported.jpg" data-folder="Original" data-name="IMG_2466_exported.jpg" data-dim="2160×3840">
+                <img src="assets/img/thumbnails/Originals/IMG_2466_exported.jpg" alt="Pond Inlet area photo IMG_2466_exported (Original)" loading="lazy" decoding="async" width="2160" height="3840">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">010<br><span class="gfolder">Original</span><br>IMG_2466_exported.jpg</div>
+                <div class="gmeta">2160×3840</div>
+              </figcaption>
+            </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_2466_exported.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_2466_exported.jpg" data-folder="8.5x11" data-name="IMG_2466_exported.jpg" data-dim="3024×3913">
-                <img src="assets/img/thumbnails/8.5x11/IMG_2466_exported.jpg" alt="IMG_2466_exported.jpg" loading="lazy" decoding="async" width="2160" height="2796">
+                 data-full="assets/img/8.5x11/IMG_2466_exported.jpg" data-preview="assets/img/previews/8.5x11/IMG_2466_exported.jpg" data-folder="8.5x11" data-name="IMG_2466_exported.jpg" data-dim="2160×2796">
+                <img src="assets/img/thumbnails/8.5x11/IMG_2466_exported.jpg" alt="Pond Inlet area photo IMG_2466_exported (8.5x11)" loading="lazy" decoding="async" width="2160" height="2796">
               </a>
               <figcaption class="gcap">
                 <div class="gname">010<br><span class="gfolder">8.5x11</span><br>IMG_2466_exported.jpg</div>
@@ -432,8 +622,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_2466_exported.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_2466_exported.jpg" data-folder="5x7" data-name="IMG_2466_exported.jpg" data-dim="2876×4032">
-                <img src="assets/img/thumbnails/5x7/IMG_2466_exported.jpg" alt="IMG_2466_exported.jpg" loading="lazy" decoding="async" width="2160" height="3028">
+                 data-full="assets/img/5x7/IMG_2466_exported.jpg" data-preview="assets/img/previews/5x7/IMG_2466_exported.jpg" data-folder="5x7" data-name="IMG_2466_exported.jpg" data-dim="2160×3028">
+                <img src="assets/img/thumbnails/5x7/IMG_2466_exported.jpg" alt="Pond Inlet area photo IMG_2466_exported (5x7)" loading="lazy" decoding="async" width="2160" height="3028">
               </a>
               <figcaption class="gcap">
                 <div class="gname">010<br><span class="gfolder">5x7</span><br>IMG_2466_exported.jpg</div>
@@ -443,11 +633,84 @@
           </div>
         </div>
 
-        
+        <div class="set">
+          <div class="sethead">
+            <p class="settitle"><span class="num">011</span> IMG_4773_exported.jpg</p>
+            <p class="setmeta">Original • 8.5x11 • 5x7</p>
+          </div>
+          <div class="setgrid">
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_4773_exported.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_4773_exported.jpg" data-preview="assets/img/previews/Originals/IMG_4773_exported.jpg" data-folder="Original" data-name="IMG_4773_exported.jpg" data-dim="3840×2160">
+                <img src="assets/img/thumbnails/Originals/IMG_4773_exported.jpg" alt="Pond Inlet area photo IMG_4773_exported (Original)" loading="lazy" decoding="async" width="3840" height="2160">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">011<br><span class="gfolder">Original</span><br>IMG_4773_exported.jpg</div>
+                <div class="gmeta">3840×2160</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/8.5x11/IMG_4773_exported.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/8.5x11/IMG_4773_exported.jpg" data-preview="assets/img/previews/8.5x11/IMG_4773_exported.jpg" data-folder="8.5x11" data-name="IMG_4773_exported.jpg" data-dim="2793×2160">
+                <img src="assets/img/thumbnails/8.5x11/IMG_4773_exported.jpg" alt="Pond Inlet area photo IMG_4773_exported (8.5x11)" loading="lazy" decoding="async" width="2793" height="2160">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">011<br><span class="gfolder">8.5x11</span><br>IMG_4773_exported.jpg</div>
+                <div class="gmeta">2793×2160</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/5x7/IMG_4773_exported.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/5x7/IMG_4773_exported.jpg" data-preview="assets/img/previews/5x7/IMG_4773_exported.jpg" data-folder="5x7" data-name="IMG_4773_exported.jpg" data-dim="3022×2160">
+                <img src="assets/img/thumbnails/5x7/IMG_4773_exported.jpg" alt="Pond Inlet area photo IMG_4773_exported (5x7)" loading="lazy" decoding="async" width="3022" height="2160">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">011<br><span class="gfolder">5x7</span><br>IMG_4773_exported.jpg</div>
+                <div class="gmeta">3022×2160</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        
+        <div class="set">
+          <div class="sethead">
+            <p class="settitle"><span class="num">012</span> IMG_4848_exported.jpg</p>
+            <p class="setmeta">Original • 8.5x11 • 5x7</p>
+          </div>
+          <div class="setgrid">
+            <figure class="gitem">
+              <a class="glink" href="assets/img/Originals/IMG_4848_exported.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/Originals/IMG_4848_exported.jpg" data-preview="assets/img/previews/Originals/IMG_4848_exported.jpg" data-folder="Original" data-name="IMG_4848_exported.jpg" data-dim="2160×3840">
+                <img src="assets/img/thumbnails/Originals/IMG_4848_exported.jpg" alt="Pond Inlet area photo IMG_4848_exported (Original)" loading="lazy" decoding="async" width="2160" height="3840">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">012<br><span class="gfolder">Original</span><br>IMG_4848_exported.jpg</div>
+                <div class="gmeta">2160×3840</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/8.5x11/IMG_4848_exported.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/8.5x11/IMG_4848_exported.jpg" data-preview="assets/img/previews/8.5x11/IMG_4848_exported.jpg" data-folder="8.5x11" data-name="IMG_4848_exported.jpg" data-dim="2160×2796">
+                <img src="assets/img/thumbnails/8.5x11/IMG_4848_exported.jpg" alt="Pond Inlet area photo IMG_4848_exported (8.5x11)" loading="lazy" decoding="async" width="2160" height="2796">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">012<br><span class="gfolder">8.5x11</span><br>IMG_4848_exported.jpg</div>
+                <div class="gmeta">2160×2796</div>
+              </figcaption>
+            </figure>
+            <figure class="gitem">
+              <a class="glink" href="assets/img/5x7/IMG_4848_exported.jpg" target="_blank" rel="noopener"
+                 data-full="assets/img/5x7/IMG_4848_exported.jpg" data-preview="assets/img/previews/5x7/IMG_4848_exported.jpg" data-folder="5x7" data-name="IMG_4848_exported.jpg" data-dim="2160×3028">
+                <img src="assets/img/thumbnails/5x7/IMG_4848_exported.jpg" alt="Pond Inlet area photo IMG_4848_exported (5x7)" loading="lazy" decoding="async" width="2160" height="3028">
+              </a>
+              <figcaption class="gcap">
+                <div class="gname">012<br><span class="gfolder">5x7</span><br>IMG_4848_exported.jpg</div>
+                <div class="gmeta">2160×3028</div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
 
-        
         <div class="set">
           <div class="sethead">
             <p class="settitle"><span class="num">013</span> IMG_6435.jpg</p>
@@ -456,8 +719,8 @@
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_6435.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_6435.jpg" data-folder="Originals" data-name="IMG_6435.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_6435.jpg" alt="IMG_6435.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_6435.jpg" data-preview="assets/img/previews/Originals/IMG_6435.jpg" data-folder="Original" data-name="IMG_6435.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_6435.jpg" alt="Pond Inlet area photo IMG_6435 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">013<br><span class="gfolder">Original</span><br>IMG_6435.jpg</div>
@@ -466,8 +729,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_6435.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_6435.jpg" data-folder="8.5x11" data-name="IMG_6435.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_6435.jpg" alt="IMG_6435.jpg" loading="lazy" decoding="async" width="3910" height="3024">
+                 data-full="assets/img/8.5x11/IMG_6435.jpg" data-preview="assets/img/previews/8.5x11/IMG_6435.jpg" data-folder="8.5x11" data-name="IMG_6435.jpg" data-dim="3910×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_6435.jpg" alt="Pond Inlet area photo IMG_6435 (8.5x11)" loading="lazy" decoding="async" width="3910" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">013<br><span class="gfolder">8.5x11</span><br>IMG_6435.jpg</div>
@@ -476,8 +739,8 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_6435.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_6435.jpg" data-folder="5x7" data-name="IMG_6435.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_6435.jpg" alt="IMG_6435.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_6435.jpg" data-preview="assets/img/previews/5x7/IMG_6435.jpg" data-folder="5x7" data-name="IMG_6435.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_6435.jpg" alt="Pond Inlet area photo IMG_6435 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
               </a>
               <figcaption class="gcap">
                 <div class="gname">013<br><span class="gfolder">5x7</span><br>IMG_6435.jpg</div>
@@ -487,7 +750,6 @@
           </div>
         </div>
 
-        
         <div class="set">
           <div class="sethead">
             <p class="settitle"><span class="num">014</span> IMG_6437.jpg</p>
@@ -496,8 +758,8 @@
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_6437.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_6437.jpg" data-folder="Originals" data-name="IMG_6437.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_6437.jpg" alt="IMG_6437.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_6437.jpg" data-preview="assets/img/previews/Originals/IMG_6437.jpg" data-folder="Original" data-name="IMG_6437.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_6437.jpg" alt="Pond Inlet area photo IMG_6437 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">014<br><span class="gfolder">Original</span><br>IMG_6437.jpg</div>
@@ -506,28 +768,27 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_6437.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_6437.jpg" data-folder="8.5x11" data-name="IMG_6437.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_6437.jpg" alt="IMG_6437.jpg" loading="lazy" decoding="async" width="3910" height="3024">
+                 data-full="assets/img/8.5x11/IMG_6437.jpg" data-preview="assets/img/previews/8.5x11/IMG_6437.jpg" data-folder="8.5x11" data-name="IMG_6437.jpg" data-dim="3910×3020">
+                <img src="assets/img/thumbnails/8.5x11/IMG_6437.jpg" alt="Pond Inlet area photo IMG_6437 (8.5x11)" loading="lazy" decoding="async" width="3910" height="3020">
               </a>
               <figcaption class="gcap">
                 <div class="gname">014<br><span class="gfolder">8.5x11</span><br>IMG_6437.jpg</div>
-                <div class="gmeta">3910×3024</div>
+                <div class="gmeta">3910×3020</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_6437.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_6437.jpg" data-folder="5x7" data-name="IMG_6437.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_6437.jpg" alt="IMG_6437.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_6437.jpg" data-preview="assets/img/previews/5x7/IMG_6437.jpg" data-folder="5x7" data-name="IMG_6437.jpg" data-dim="4028×2879">
+                <img src="assets/img/thumbnails/5x7/IMG_6437.jpg" alt="Pond Inlet area photo IMG_6437 (5x7)" loading="lazy" decoding="async" width="4028" height="2879">
               </a>
               <figcaption class="gcap">
                 <div class="gname">014<br><span class="gfolder">5x7</span><br>IMG_6437.jpg</div>
-                <div class="gmeta">4032×2883</div>
+                <div class="gmeta">4028×2879</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-        
         <div class="set">
           <div class="sethead">
             <p class="settitle"><span class="num">015</span> IMG_6439.jpg</p>
@@ -536,8 +797,8 @@
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_6439.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_6439.jpg" data-folder="Originals" data-name="IMG_6439.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_6439.jpg" alt="IMG_6439.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_6439.jpg" data-preview="assets/img/previews/Originals/IMG_6439.jpg" data-folder="Original" data-name="IMG_6439.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_6439.jpg" alt="Pond Inlet area photo IMG_6439 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
                 <div class="gname">015<br><span class="gfolder">Original</span><br>IMG_6439.jpg</div>
@@ -546,370 +807,311 @@
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_6439.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_6439.jpg" data-folder="8.5x11" data-name="IMG_6439.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_6439.jpg" alt="IMG_6439.jpg" loading="lazy" decoding="async" width="3910" height="3024">
+                 data-full="assets/img/8.5x11/IMG_6439.jpg" data-preview="assets/img/previews/8.5x11/IMG_6439.jpg" data-folder="8.5x11" data-name="IMG_6439.jpg" data-dim="3910×3020">
+                <img src="assets/img/thumbnails/8.5x11/IMG_6439.jpg" alt="Pond Inlet area photo IMG_6439 (8.5x11)" loading="lazy" decoding="async" width="3910" height="3020">
               </a>
               <figcaption class="gcap">
                 <div class="gname">015<br><span class="gfolder">8.5x11</span><br>IMG_6439.jpg</div>
-                <div class="gmeta">3910×3024</div>
+                <div class="gmeta">3910×3020</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_6439.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_6439.jpg" data-folder="5x7" data-name="IMG_6439.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_6439.jpg" alt="IMG_6439.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_6439.jpg" data-preview="assets/img/previews/5x7/IMG_6439.jpg" data-folder="5x7" data-name="IMG_6439.jpg" data-dim="4028×2879">
+                <img src="assets/img/thumbnails/5x7/IMG_6439.jpg" alt="Pond Inlet area photo IMG_6439 (5x7)" loading="lazy" decoding="async" width="4028" height="2879">
               </a>
               <figcaption class="gcap">
                 <div class="gname">015<br><span class="gfolder">5x7</span><br>IMG_6439.jpg</div>
-                <div class="gmeta">4032×2883</div>
+                <div class="gmeta">4028×2879</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-        
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">016</span> IMG_2464.jpg</p>
-            <p class="setmeta">Original • 8.5x11 • 5x7</p>
-          </div>
-          <div class="setgrid">
-            <figure class="gitem">
-              <a class="glink" href="assets/img/Originals/IMG_2464.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_2464.jpg" data-folder="Originals" data-name="IMG_2464.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_2464.jpg" alt="IMG_2464.jpg" loading="lazy" decoding="async" width="4032" height="3024">
-              </a>
-              <figcaption class="gcap">
-                <div class="gname">016<br><span class="gfolder">Original</span><br>IMG_2464.jpg</div>
-                <div class="gmeta">4032×3024</div>
-              </figcaption>
-            </figure>
-            <figure class="gitem">
-              <a class="glink" href="assets/img/8.5x11/IMG_2464.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_2464.jpg" data-folder="8.5x11" data-name="IMG_2464.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_2464.jpg" alt="IMG_2464.jpg" loading="lazy" decoding="async" width="3910" height="3024">
-              </a>
-              <figcaption class="gcap">
-                <div class="gname">016<br><span class="gfolder">8.5x11</span><br>IMG_2464.jpg</div>
-                <div class="gmeta">3910×3024</div>
-              </figcaption>
-            </figure>
-            <figure class="gitem">
-              <a class="glink" href="assets/img/5x7/IMG_2464.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_2464.jpg" data-folder="5x7" data-name="IMG_2464.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_2464.jpg" alt="IMG_2464.jpg" loading="lazy" decoding="async" width="4032" height="2883">
-              </a>
-              <figcaption class="gcap">
-                <div class="gname">016<br><span class="gfolder">5x7</span><br>IMG_2464.jpg</div>
-                <div class="gmeta">4032×2883</div>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-
-        
-        <div class="set">
-          <div class="sethead">
-            <p class="settitle"><span class="num">017</span> IMG_5079_exported_0.jpg</p>
+            <p class="settitle"><span class="num">016</span> IMG_5079_exported_0.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_5079_exported_0.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_5079_exported_0.jpg" data-folder="Originals" data-name="IMG_5079_exported_0.jpg" data-dim="3840x2160">
-                <img src="assets/img/thumbnails/Originals/IMG_5079_exported_0.jpg" alt="IMG_5079_exported_0.jpg" loading="lazy" decoding="async" width="3840" height="2160">
+                 data-full="assets/img/Originals/IMG_5079_exported_0.jpg" data-preview="assets/img/previews/Originals/IMG_5079_exported_0.jpg" data-folder="Original" data-name="IMG_5079_exported_0.jpg" data-dim="3840×2160">
+                <img src="assets/img/thumbnails/Originals/IMG_5079_exported_0.jpg" alt="Pond Inlet area photo IMG_5079_exported_0 (Original)" loading="lazy" decoding="async" width="3840" height="2160">
               </a>
               <figcaption class="gcap">
-                <div class="gname">017<br><span class="gfolder">Original</span><br>IMG_5079_exported_0.jpg</div>
+                <div class="gname">016<br><span class="gfolder">Original</span><br>IMG_5079_exported_0.jpg</div>
                 <div class="gmeta">3840×2160</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_5079_exported_0.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_5079_exported_0.jpg" data-folder="8.5x11" data-name="IMG_5079_exported_0.jpg" data-dim="2797x2160">
-                <img src="assets/img/thumbnails/8.5x11/IMG_5079_exported_0.jpg" alt="IMG_5079_exported_0.jpg" loading="lazy" decoding="async" width="2797" height="2160">
+                 data-full="assets/img/8.5x11/IMG_5079_exported_0.jpg" data-preview="assets/img/previews/8.5x11/IMG_5079_exported_0.jpg" data-folder="8.5x11" data-name="IMG_5079_exported_0.jpg" data-dim="2797×2160">
+                <img src="assets/img/thumbnails/8.5x11/IMG_5079_exported_0.jpg" alt="Pond Inlet area photo IMG_5079_exported_0 (8.5x11)" loading="lazy" decoding="async" width="2797" height="2160">
               </a>
               <figcaption class="gcap">
-                <div class="gname">017<br><span class="gfolder">8.5x11</span><br>IMG_5079_exported_0.jpg</div>
+                <div class="gname">016<br><span class="gfolder">8.5x11</span><br>IMG_5079_exported_0.jpg</div>
                 <div class="gmeta">2797×2160</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_5079_exported_0.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_5079_exported_0.jpg" data-folder="5x7" data-name="IMG_5079_exported_0.jpg" data-dim="3025x2160">
-                <img src="assets/img/thumbnails/5x7/IMG_5079_exported_0.jpg" alt="IMG_5079_exported_0.jpg" loading="lazy" decoding="async" width="3025" height="2160">
+                 data-full="assets/img/5x7/IMG_5079_exported_0.jpg" data-preview="assets/img/previews/5x7/IMG_5079_exported_0.jpg" data-folder="5x7" data-name="IMG_5079_exported_0.jpg" data-dim="3025×2160">
+                <img src="assets/img/thumbnails/5x7/IMG_5079_exported_0.jpg" alt="Pond Inlet area photo IMG_5079_exported_0 (5x7)" loading="lazy" decoding="async" width="3025" height="2160">
               </a>
               <figcaption class="gcap">
-                <div class="gname">017<br><span class="gfolder">5x7</span><br>IMG_5079_exported_0.jpg</div>
+                <div class="gname">016<br><span class="gfolder">5x7</span><br>IMG_5079_exported_0.jpg</div>
                 <div class="gmeta">3025×2160</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-        
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">018</span> IMG_0705</p>
+            <p class="settitle"><span class="num">017</span> IMG_0705.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_0705.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_0705.jpg" data-folder="Originals" data-name="IMG_0705.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_0705.jpg" alt="IMG_0705.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_0705.jpg" data-preview="assets/img/previews/Originals/IMG_0705.jpg" data-folder="Original" data-name="IMG_0705.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_0705.jpg" alt="Pond Inlet area photo IMG_0705 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">018<br><span class="gfolder">Original</span><br>IMG_0705.jpg</div>
-                <div class="gmeta">4032x3024</div>
+                <div class="gname">017<br><span class="gfolder">Original</span><br>IMG_0705.jpg</div>
+                <div class="gmeta">4032×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_0705.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_0705.jpg" data-folder="8.5x11" data-name="IMG_0705" data-dim="3913x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_0705.jpg" alt="IMG_0705.jpg" loading="lazy" decoding="async" width="3913" height="3024">
+                 data-full="assets/img/8.5x11/IMG_0705.jpg" data-preview="assets/img/previews/8.5x11/IMG_0705.jpg" data-folder="8.5x11" data-name="IMG_0705.jpg" data-dim="3913×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_0705.jpg" alt="Pond Inlet area photo IMG_0705 (8.5x11)" loading="lazy" decoding="async" width="3913" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">018<br><span class="gfolder">8.5x11</span><br>IMG_0705.jpg</div>
-                <div class="gmeta">3913x3024</div>
+                <div class="gname">017<br><span class="gfolder">8.5x11</span><br>IMG_0705.jpg</div>
+                <div class="gmeta">3913×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_0705.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_0705.jpg" data-folder="5x7" data-name="IMG_0705.jpg" data-dim="4032x2882">
-                <img src="assets/img/thumbnails/5x7/IMG_0705.jpg" alt="IMG_0705.jpg" loading="lazy" decoding="async" width="4032" height="2882">
+                 data-full="assets/img/5x7/IMG_0705.jpg" data-preview="assets/img/previews/5x7/IMG_0705.jpg" data-folder="5x7" data-name="IMG_0705.jpg" data-dim="4032×2882">
+                <img src="assets/img/thumbnails/5x7/IMG_0705.jpg" alt="Pond Inlet area photo IMG_0705 (5x7)" loading="lazy" decoding="async" width="4032" height="2882">
               </a>
               <figcaption class="gcap">
-                <div class="gname">018<br><span class="gfolder">5x7</span><br>IMG_0705.jpg</div>
-                <div class="gmeta">4032x2882</div>
+                <div class="gname">017<br><span class="gfolder">5x7</span><br>IMG_0705.jpg</div>
+                <div class="gmeta">4032×2882</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-
-
-        
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">019</span> IMG_5118.jpg</p>
+            <p class="settitle"><span class="num">018</span> IMG_5118.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_5118.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_5118.jpg" data-folder="Originals" data-name="IMG_5118.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_5118.jpg" alt="IMG_5118.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_5118.jpg" data-preview="assets/img/previews/Originals/IMG_5118.jpg" data-folder="Original" data-name="IMG_5118.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_5118.jpg" alt="Pond Inlet area photo IMG_5118 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">019<br><span class="gfolder">Original</span><br>IMG_5118.jpg</div>
-                <div class="gmeta">4032x3024</div>
+                <div class="gname">018<br><span class="gfolder">Original</span><br>IMG_5118.jpg</div>
+                <div class="gmeta">4032×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_5118.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_5118.jpg" data-folder="8.5x11" data-name="IMG_5118.jpg" data-dim="3909x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_5118.jpg" alt="IMG_5118.jpg" loading="lazy" decoding="async" width="3909" height="3024">
+                 data-full="assets/img/8.5x11/IMG_5118.jpg" data-preview="assets/img/previews/8.5x11/IMG_5118.jpg" data-folder="8.5x11" data-name="IMG_5118.jpg" data-dim="3909×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_5118.jpg" alt="Pond Inlet area photo IMG_5118 (8.5x11)" loading="lazy" decoding="async" width="3909" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">019<br><span class="gfolder">8.5x11</span><br>IMG_5118.jpg</div>
-                <div class="gmeta">3909x3024</div>
+                <div class="gname">018<br><span class="gfolder">8.5x11</span><br>IMG_5118.jpg</div>
+                <div class="gmeta">3909×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_5118.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_5118.jpg" data-folder="5x7" data-name="IMG_5118.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_5118.jpg" alt="IMG_5118.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_5118.jpg" data-preview="assets/img/previews/5x7/IMG_5118.jpg" data-folder="5x7" data-name="IMG_5118.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_5118.jpg" alt="Pond Inlet area photo IMG_5118 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
               </a>
               <figcaption class="gcap">
-                <div class="gname">019<br><span class="gfolder">5x7</span><br>IMG_5118.jpg</div>
-                <div class="gmeta">4032x2883</div>
+                <div class="gname">018<br><span class="gfolder">5x7</span><br>IMG_5118.jpg</div>
+                <div class="gmeta">4032×2883</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-
-
-
-        
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">020</span> IMG_6660.jpg</p>
+            <p class="settitle"><span class="num">019</span> IMG_6660.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_6660.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_6660.jpg" data-folder="Originals" data-name="IMG_6660.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_6660.jpg" alt="IMG_6660.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_6660.jpg" data-preview="assets/img/previews/Originals/IMG_6660.jpg" data-folder="Original" data-name="IMG_6660.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_6660.jpg" alt="Pond Inlet area photo IMG_6660 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">020<br><span class="gfolder">Original</span><br>IMG_6660.jpg</div>
-                <div class="gmeta">4032x3024</div>
+                <div class="gname">019<br><span class="gfolder">Original</span><br>IMG_6660.jpg</div>
+                <div class="gmeta">4032×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_6660.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_6660.jpg" data-folder="8.5x11" data-name="IMG_6660.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_6660.jpg" alt="IMG_6660.jpg" loading="lazy" decoding="async" width="3910" height="3024">
+                 data-full="assets/img/8.5x11/IMG_6660.jpg" data-preview="assets/img/previews/8.5x11/IMG_6660.jpg" data-folder="8.5x11" data-name="IMG_6660.jpg" data-dim="3910×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_6660.jpg" alt="Pond Inlet area photo IMG_6660 (8.5x11)" loading="lazy" decoding="async" width="3910" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">020<br><span class="gfolder">8.5x11</span><br>IMG_6660.jpg</div>
-                <div class="gmeta">3910x3024</div>
+                <div class="gname">019<br><span class="gfolder">8.5x11</span><br>IMG_6660.jpg</div>
+                <div class="gmeta">3910×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_6660.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_6660.jpg" data-folder="5x7" data-name="IMG_6660.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_6660.jpg" alt="IMG_6660.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_6660.jpg" data-preview="assets/img/previews/5x7/IMG_6660.jpg" data-folder="5x7" data-name="IMG_6660.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_6660.jpg" alt="Pond Inlet area photo IMG_6660 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
               </a>
               <figcaption class="gcap">
-                <div class="gname">020<br><span class="gfolder">5x7</span><br>IMG_6660.jpg</div>
-                <div class="gmeta">4032x2883</div>
+                <div class="gname">019<br><span class="gfolder">5x7</span><br>IMG_6660.jpg</div>
+                <div class="gmeta">4032×2883</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-
-
-       
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">021</span> IMG_6794.jpg</p>
+            <p class="settitle"><span class="num">020</span> IMG_6794.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_6794.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_6794.jpg" data-folder="Originals" data-name="IMG_6794.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_6794.jpg" alt="IMG_6794.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_6794.jpg" data-preview="assets/img/previews/Originals/IMG_6794.jpg" data-folder="Original" data-name="IMG_6794.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_6794.jpg" alt="Pond Inlet area photo IMG_6794 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">021<br><span class="gfolder">Original</span><br>IMG_6794.jpg</div>
-                <div class="gmeta">4032x3024</div>
+                <div class="gname">020<br><span class="gfolder">Original</span><br>IMG_6794.jpg</div>
+                <div class="gmeta">4032×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_6794.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_6794.jpg" data-folder="8.5x11" data-name="IMG_6794.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_6794.jpg" alt="IMG_6794.jpg" loading="lazy" decoding="async" width="3910" height="3024">
+                 data-full="assets/img/8.5x11/IMG_6794.jpg" data-preview="assets/img/previews/8.5x11/IMG_6794.jpg" data-folder="8.5x11" data-name="IMG_6794.jpg" data-dim="3913×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_6794.jpg" alt="Pond Inlet area photo IMG_6794 (8.5x11)" loading="lazy" decoding="async" width="3913" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">021<br><span class="gfolder">8.5x11</span><br>IMG_6794.jpg</div>
-                <div class="gmeta">3910x3024</div>
+                <div class="gname">020<br><span class="gfolder">8.5x11</span><br>IMG_6794.jpg</div>
+                <div class="gmeta">3913×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_6794.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_6794.jpg" data-folder="5x7" data-name="IMG_6794.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_6794.jpg" alt="IMG_6794.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_6794.jpg" data-preview="assets/img/previews/5x7/IMG_6794.jpg" data-folder="5x7" data-name="IMG_6794.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_6794.jpg" alt="Pond Inlet area photo IMG_6794 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
               </a>
               <figcaption class="gcap">
-                <div class="gname">021<br><span class="gfolder">5x7</span><br>IMG_6794.jpg</div>
-                <div class="gmeta">4032x2883</div>
+                <div class="gname">020<br><span class="gfolder">5x7</span><br>IMG_6794.jpg</div>
+                <div class="gmeta">4032×2883</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-
-
-       
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">022</span> IMG_6795.jpg</p>
+            <p class="settitle"><span class="num">021</span> IMG_6795.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_6795.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_6795.jpg" data-folder="Originals" data-name="IMG_6795.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_6795.jpg" alt="IMG_6795.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_6795.jpg" data-preview="assets/img/previews/Originals/IMG_6795.jpg" data-folder="Original" data-name="IMG_6795.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_6795.jpg" alt="Pond Inlet area photo IMG_6795 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">022<br><span class="gfolder">Original</span><br>IMG_6795.jpg</div>
-                <div class="gmeta">4032x3024</div>
+                <div class="gname">021<br><span class="gfolder">Original</span><br>IMG_6795.jpg</div>
+                <div class="gmeta">4032×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_6795.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_6795.jpg" data-folder="8.5x11" data-name="IMG_6795.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_6795.jpg" alt="IMG_6795.jpg" loading="lazy" decoding="async" width="3910" height="3024">
+                 data-full="assets/img/8.5x11/IMG_6795.jpg" data-preview="assets/img/previews/8.5x11/IMG_6795.jpg" data-folder="8.5x11" data-name="IMG_6795.jpg" data-dim="3913×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_6795.jpg" alt="Pond Inlet area photo IMG_6795 (8.5x11)" loading="lazy" decoding="async" width="3913" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">022<br><span class="gfolder">8.5x11</span><br>IMG_6795.jpg</div>
-                <div class="gmeta">3910x3024</div>
+                <div class="gname">021<br><span class="gfolder">8.5x11</span><br>IMG_6795.jpg</div>
+                <div class="gmeta">3913×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_6795.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_6795.jpg" data-folder="5x7" data-name="IMG_6795.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_6795.jpg" alt="IMG_6795.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_6795.jpg" data-preview="assets/img/previews/5x7/IMG_6795.jpg" data-folder="5x7" data-name="IMG_6795.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_6795.jpg" alt="Pond Inlet area photo IMG_6795 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
               </a>
               <figcaption class="gcap">
-                <div class="gname">022<br><span class="gfolder">5x7</span><br>IMG_6795.jpg</div>
-                <div class="gmeta">4032x2883</div>
+                <div class="gname">021<br><span class="gfolder">5x7</span><br>IMG_6795.jpg</div>
+                <div class="gmeta">4032×2883</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-
-
-       
         <div class="set">
           <div class="sethead">
-            <p class="settitle"><span class="num">023</span> IMG_6823.jpg</p>
+            <p class="settitle"><span class="num">022</span> IMG_6823.jpg</p>
             <p class="setmeta">Original • 8.5x11 • 5x7</p>
           </div>
           <div class="setgrid">
             <figure class="gitem">
               <a class="glink" href="assets/img/Originals/IMG_6823.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/Originals/IMG_6823.jpg" data-folder="Originals" data-name="IMG_6823.jpg" data-dim="4032x3024">
-                <img src="assets/img/thumbnails/Originals/IMG_6823.jpg" alt="IMG_6823.jpg" loading="lazy" decoding="async" width="4032" height="3024">
+                 data-full="assets/img/Originals/IMG_6823.jpg" data-preview="assets/img/previews/Originals/IMG_6823.jpg" data-folder="Original" data-name="IMG_6823.jpg" data-dim="4032×3024">
+                <img src="assets/img/thumbnails/Originals/IMG_6823.jpg" alt="Pond Inlet area photo IMG_6823 (Original)" loading="lazy" decoding="async" width="4032" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">023<br><span class="gfolder">Original</span><br>IMG_6823.jpg</div>
-                <div class="gmeta">4032x3024</div>
+                <div class="gname">022<br><span class="gfolder">Original</span><br>IMG_6823.jpg</div>
+                <div class="gmeta">4032×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/8.5x11/IMG_6823.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/8.5x11/IMG_6823.jpg" data-folder="8.5x11" data-name="IMG_6823.jpg" data-dim="3910x3024">
-                <img src="assets/img/thumbnails/8.5x11/IMG_6823.jpg" alt="IMG_6823.jpg" loading="lazy" decoding="async" width="3910" height="3024">
+                 data-full="assets/img/8.5x11/IMG_6823.jpg" data-preview="assets/img/previews/8.5x11/IMG_6823.jpg" data-folder="8.5x11" data-name="IMG_6823.jpg" data-dim="3909×3024">
+                <img src="assets/img/thumbnails/8.5x11/IMG_6823.jpg" alt="Pond Inlet area photo IMG_6823 (8.5x11)" loading="lazy" decoding="async" width="3909" height="3024">
               </a>
               <figcaption class="gcap">
-                <div class="gname">023<br><span class="gfolder">8.5x11</span><br>IMG_6823.jpg</div>
-                <div class="gmeta">3910x3024</div>
+                <div class="gname">022<br><span class="gfolder">8.5x11</span><br>IMG_6823.jpg</div>
+                <div class="gmeta">3909×3024</div>
               </figcaption>
             </figure>
             <figure class="gitem">
               <a class="glink" href="assets/img/5x7/IMG_6823.jpg" target="_blank" rel="noopener"
-                 data-full="assets/img/5x7/IMG_6823.jpg" data-folder="5x7" data-name="IMG_6823.jpg" data-dim="4032x2883">
-                <img src="assets/img/thumbnails/5x7/IMG_6823.jpg" alt="IMG_6823.jpg" loading="lazy" decoding="async" width="4032" height="2883">
+                 data-full="assets/img/5x7/IMG_6823.jpg" data-preview="assets/img/previews/5x7/IMG_6823.jpg" data-folder="5x7" data-name="IMG_6823.jpg" data-dim="4032×2883">
+                <img src="assets/img/thumbnails/5x7/IMG_6823.jpg" alt="Pond Inlet area photo IMG_6823 (5x7)" loading="lazy" decoding="async" width="4032" height="2883">
               </a>
               <figcaption class="gcap">
-                <div class="gname">023<br><span class="gfolder">5x7</span><br>IMG_6823.jpg</div>
-                <div class="gmeta">4032x2883</div>
+                <div class="gname">022<br><span class="gfolder">5x7</span><br>IMG_6823.jpg</div>
+                <div class="gmeta">4032×2883</div>
               </figcaption>
             </figure>
           </div>
         </div>
 
-
-
       </div>
     </section>
+  </main>
 
-    <footer class="footer">
+<footer class="footer">
   <div class="container narrow">
     <div class="hr"></div>
-    <p>This site does not collect analytics or personal data.</p>
+    <p>This site uses Google Analytics to count visits and see which pages are helpful. No names, emails or ads are involved. <a href="/privacy/">Privacy</a></p>
+    <p class="muted">Built and maintained by <a href="https://fromgravelhill.ca/">From Gravel Hill Enterprises</a>.</p>
   </div>
 </footer>
-  </main>
 
   <div class="lightbox" id="lightbox" hidden aria-hidden="true">
     <div class="lightbox-inner" role="dialog" aria-modal="true" aria-label="Image viewer">
@@ -934,6 +1136,7 @@
     const links = Array.from(document.querySelectorAll('a.glink'));
 
     let returnFocus = null;
+    let currentFull = null;
 
     function getFocusableElements(){
       return Array.from(
@@ -955,7 +1158,7 @@
       if (dim) parts.push(dim);
 
       lbMeta.textContent = parts.join(' • ');
-      lbOpen.href = href;
+      lbOpen.href = currentFull || href;
 
       lightbox.hidden = false;
       lightbox.setAttribute('aria-hidden', 'false');
@@ -986,8 +1189,9 @@
     links.forEach(a => {
       a.addEventListener('click', (e) => {
         e.preventDefault();
+        currentFull = a.getAttribute('data-full') || a.href;
         openLB(
-          a.getAttribute('data-full') || a.href,
+          a.dataset.preview || currentFull,
           a.dataset.folder,
           a.dataset.name,
           a.dataset.dim
