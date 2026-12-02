@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex"/>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <title>Offline | High Arctic Good News</title>
+  <meta name="description" content="How High Arctic Good News uses Google Analytics and what information is collected."/>
+
+  <link rel="canonical" href="https://higharcticgoodnews.ca/offline.html"/>
+  
+  <meta property="og:site_name" content="High Arctic Good News"/>
+  <meta property="og:title" content="Offline | High Arctic Good News"/>
+  <meta property="og:description" content="How High Arctic Good News uses Google Analytics and what information is collected."/>
+  <meta property="og:image" content="https://higharcticgoodnews.ca/assets/img/social-card.jpg"/>
+  <meta property="og:image:type" content="image/jpeg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="High Arctic Good News"/>
+  <meta property="og:url" content="https://higharcticgoodnews.ca/offline.html"/>
+  <meta property="og:type" content="website"/>
+
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Offline | High Arctic Good News"/>
+  <meta name="twitter:description" content="How High Arctic Good News uses Google Analytics and what information is collected."/>
+  <meta name="twitter:image" content="https://higharcticgoodnews.ca/assets/img/social-card.jpg"/>
+  <meta name="twitter:image:alt" content="High Arctic Good News"/>
+
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml"/>
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"/>
+  <link rel="manifest" href="/manifest.webmanifest"/>
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)"/>
+  <meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)"/>
+  <meta name="apple-mobile-web-app-title" content="Good News"/>
+  <link rel="stylesheet" href="/assets/css/site.css"/>
+  <script src="/assets/js/analytics.js" defer></script>
+  <script src="/assets/js/offline.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="container site-header-inner">
+    <a class="site-brand" href="/" aria-label="High Arctic Good News home">
+      <span class="site-brand-title">High Arctic Good News</span>
+    </a>
+
+    <nav class="site-nav site-nav--desktop" aria-label="Primary navigation">
+        <a class="site-nav-link" href="/">Home</a>
+        <a class="site-nav-link" href="/gospel/">Gospel</a>
+        <a class="site-nav-link" href="/verses/">Verses</a>
+        <a class="site-nav-link" href="/videos/">Videos</a>
+        <a class="site-nav-link" href="/contact/">Contact</a>
+    </nav>
+
+    <details class="site-menu">
+      <summary>Menu</summary>
+      <nav class="site-nav site-nav--mobile" aria-label="Mobile navigation">
+          <a class="site-nav-link" href="/">Home</a>
+          <a class="site-nav-link" href="/gospel/">Gospel</a>
+          <a class="site-nav-link" href="/verses/">Verses</a>
+          <a class="site-nav-link" href="/videos/">Videos</a>
+          <a class="site-nav-link" href="/contact/">Contact</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<section class="hero hero--section" aria-label="Pond Inlet photo">
+  <picture>
+    <source type="image/webp" srcset="/assets/img/home-1600.webp" media="(min-width: 900px)"/>
+    <source srcset="/assets/img/home-1600.jpg" media="(min-width: 900px)"/>
+    <source type="image/webp" srcset="/assets/img/home-900.webp" media="(max-width: 899px)"/>
+    <source srcset="/assets/img/home-900.jpg" media="(max-width: 899px)"/>
+    <img src="/assets/img/home-900.jpg" alt="Pond Inlet area, Nunavut"/>
+  </picture>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1 class="hero-badge">You’re offline</h1>
+    </div>
+  </div>
+</section>
+<div class="container">
+  <main id="content">
+    <div class="container narrow">
+      <div class="stack">
+        <section class="card">
+  <h2>No internet connection</h2>
+  <p>This page hasn’t been saved on your device yet. These pages are available offline:</p>
+  <ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/gospel/">The Gospel</a></li>
+    <li><a href="/verses/">Verses</a> (John 3:16, Romans 6:23, John 14:6, Acts 16:31, John 5:24, 1 Peter 3:18, Psalm 34:8)</li>
+    <li><a href="/contact/">Contact</a></li>
+  </ul>
+  <p>Videos need an internet connection to play.</p>
+  <p><button type="button" class="btn" onclick="location.reload()">Try again</button></p>
+</section>
+      </div>
+    </div>
+  </main>
+</div>
+<footer class="footer">
+  <div class="container narrow">
+    <div class="hr"></div>
+    <p>This site uses Google Analytics to count visits and see which pages are helpful. No names, emails or ads are involved. <a href="/privacy/">Privacy</a></p>
+    <p class="muted">Built and maintained by <a href="https://fromgravelhill.ca/">From Gravel Hill Enterprises</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
