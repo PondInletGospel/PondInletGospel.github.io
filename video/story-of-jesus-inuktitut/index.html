@@ -30,9 +30,16 @@
   <meta name="twitter:image:alt" content="The Story of Jesus (Inuktitut) - High Arctic Good News"/>
 
   <!-- Assets -->
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
   <link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml"/>
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"/>
+  <link rel="manifest" href="/manifest.webmanifest"/>
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)"/>
+  <meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)"/>
+  <meta name="apple-mobile-web-app-title" content="Good News"/>
   <link rel="stylesheet" href="../../assets/css/site.css"/>
   <script src="../../assets/js/analytics.js" defer></script>
+  <script src="../../assets/js/video.js" defer></script>
 </head>
 
 <body>
@@ -67,7 +74,9 @@
 
 <section class="hero" aria-label="Pond Inlet photo">
   <picture>
+    <source type="image/webp" srcset="../../assets/img/home-1600.webp" media="(min-width: 900px)"/>
     <source srcset="../../assets/img/home-1600.jpg" media="(min-width: 900px)"/>
+    <source type="image/webp" srcset="../../assets/img/home-900.webp" media="(max-width: 899px)"/>
     <source srcset="../../assets/img/home-900.jpg" media="(max-width: 899px)"/>
     <img src="../../assets/img/home-900.jpg" alt="Pond Inlet area, Nunavut (photo)"/>
   </picture>
@@ -89,13 +98,11 @@
 
           <div class="video-wrap" aria-label="Embedded video">
             <div class="video">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/L4IFjJ55G_w?rel=0&modestbranding=1"
-                title="The Story of Jesus (Inuktitut)"
-                loading="lazy"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen></iframe>
+              <button type="button" class="yt-facade" data-id="L4IFjJ55G_w" data-title="The Story of Jesus (Inuktitut)" aria-label="Play video: The Story of Jesus (Inuktitut)">
+                <img src="https://i.ytimg.com/vi/L4IFjJ55G_w/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                <span class="yt-play" aria-hidden="true"></span>
+              </button>
+              <noscript><a class="yt-nojs" href="https://www.youtube.com/watch?v=L4IFjJ55G_w">Watch “The Story of Jesus (Inuktitut)” on YouTube</a></noscript>
             </div>
           </div>
 

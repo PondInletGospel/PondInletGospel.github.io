@@ -24,6 +24,21 @@ Each verse page uses its own 1200×630 share image from `assets/img/social/<vers
 
 Remove GPS/location data from new photos before adding them.
 
+## Save as app (Android / iPhone)
+
+`manifest.webmanifest` plus the icons in `assets/icons/` let visitors install the site:
+Android Chrome menu ⋮ → "Install app" / "Add to Home screen"; iPhone Safari Share → "Add to Home Screen".
+Visits from the installed app show in Analytics with `?source=app`.
+
+## Videos
+
+Video pages show a YouTube thumbnail and load the player only when Play is tapped (`assets/js/video.js`).
+For a new video, copy an existing `video/*/index.html` and change `data-id`, `data-title` and the thumbnail URL.
+
+## Photos
+
+Hero photos have `.webp` copies next to each `.jpg`; pages offer WebP first and fall back to JPG.
+
 ## Analytics
 
 Google Analytics 4 is loaded by `assets/js/analytics.js` (Measurement ID set there). It only runs on higharcticgoodnews.ca, not when testing locally. New pages must include:
