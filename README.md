@@ -79,6 +79,16 @@ Visits from the installed app show with `?source=app` on the page address.
 
 `sw.js` must stay in the root folder. A service worker can only work for the folder it is in and the folders below it. In `assets/js/` it could only handle files in that folder, not the pages.
 
+### Structured data (search engines)
+
+Each public page has a `<script type="application/ld+json">` block in its `<head>` that tells Google what the page is:
+- Home: the site (WebSite) and its publisher (Organization)
+- Section pages: breadcrumbs (Home › Section)
+- Verse pages: breadcrumbs plus page details
+- Video pages: breadcrumbs plus video details (title, description, thumbnail, upload date, length), which can show the video with a thumbnail in Google results
+
+Check a page with Google's Rich Results Test: https://search.google.com/test/rich-results
+
 ### Videos
 
 Video pages show the YouTube thumbnail with a play button. The YouTube player loads only when Play is tapped, which saves data on slow connections. Videos use YouTube's privacy-enhanced mode.
@@ -97,13 +107,15 @@ Page photos have a `.webp` copy next to each `.jpg`. Pages offer WebP first (abo
 4. Add a 1200×630 share image as `assets/img/social/<verse>.jpg` and set it in the page's `og:image` and `twitter:image` tags.
 5. Add the verse card to `verses/index.html`. Its position there sets the Previous/Next order.
 6. Update the Previous/Next links on the new page and on the verse pages either side of it.
-7. Add the page to `sitemap.xml`.
-8. Add the page address to the `PRECACHE` list in `sw.js` and raise `VERSION` (for example `v1` → `v2`).
+7. Update the structured data block in the new page's `<head>`: the verse reference, address, description and share image.
+8. Add the page to `sitemap.xml`.
+9. Add the page address to the `PRECACHE` list in `sw.js` and raise `VERSION` (for example `v1` → `v2`).
 
 ### Add a new video
 
 1. Copy an existing folder in `video/` and rename it.
 2. Change `data-id` (the YouTube video ID), `data-title`, the thumbnail URL and the "Watch on YouTube" link.
+   In the structured data block, update the name, description, video ID (3 places), upload date and length (from the YouTube page).
 3. Add it to `videos/index.html`, `sitemap.xml`, and the `PRECACHE` list in `sw.js` (raise `VERSION`).
 
 ### Add any new page

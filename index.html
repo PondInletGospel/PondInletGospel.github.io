@@ -36,6 +36,48 @@
   <link rel="stylesheet" href="assets/css/site.css"/>
   <script src="assets/js/analytics.js" defer></script>
   <script src="/assets/js/offline.js" defer></script>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://higharcticgoodnews.ca/#organization",
+        "name": "High Arctic Good News",
+        "url": "https://higharcticgoodnews.ca/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://higharcticgoodnews.ca/assets/icons/icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Pond Inlet, Nunavut, Canada"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://higharcticgoodnews.ca/#website",
+        "name": "High Arctic Good News",
+        "url": "https://higharcticgoodnews.ca/",
+        "description": "High Arctic Good News is a simple, low-bandwidth Gospel ministry website based in Pond Inlet, Nunavut.",
+        "inLanguage": [
+          "en",
+          "iu"
+        ],
+        "publisher": {
+          "@id": "https://higharcticgoodnews.ca/#organization"
+        },
+        "maintainer": {
+          "@type": "Organization",
+          "name": "From Gravel Hill Enterprises",
+          "url": "https://fromgravelhill.ca/"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
