@@ -134,12 +134,18 @@ Every page's footer must include the analytics notice with the Privacy link and 
 3. Add a 1600px JPG copy to `assets/img/previews/<folder>/` (Printables previews go in `previews/Printables/`).
 4. Copy an existing photo set in `originals.html` and change the file names, sizes and number.
 
-## Future language structure
+## Inuktitut pages
 
-Inuktitut pages are waiting on a local translation. Keep the existing root URLs as English to preserve QR codes and links. Add translations under separate folders:
+Inuktitut pages are built from a translation spreadsheet with the Inuktitut translation kit (kept outside this repo).
+When built, they live under:
 
 - `/iu/` for Inuktitut syllabics
-- `/iu-latn/` for Inuktitut Roman orthography
+- `/iu-latn/` for Inuktitut Roman orthography (only if that column is translated)
+
+English pages keep their current addresses, so QR codes and links keep working. The build adds an English | ᐃᓄᒃᑎᑐᑦ switcher
+(styled by `.lang-switch` in `site.css`), language links (`hreflang`), sitemap entries and offline support for the Inuktitut pages.
+
+If English text changes after the Inuktitut pages are built, regenerate the spreadsheet with the kit so the translator can see what changed.
 
 ## Test locally
 

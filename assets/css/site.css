@@ -339,3 +339,12 @@ main{padding:18px 0 54px}
 
 /* Footer links: visible as links */
 .footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* Language switcher (English / Inuktitut), added when Inuktitut pages are built */
+.lang-switch{display:flex;gap:4px;margin-left:auto;flex-shrink:0}
+.lang-switch a{display:inline-block;padding:6px 10px;border-radius:999px;border:1px solid var(--border);color:var(--text);text-decoration:none;font-size:.9rem;font-weight:600;line-height:1.2}
+.lang-switch a:hover,.lang-switch a:focus-visible{border-color:var(--accent)}
+.lang-switch a[aria-current]{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme: dark){.lang-switch a[aria-current]{color:#0b0f14}}
+.lang-switch + .site-nav--desktop,.lang-switch ~ .site-menu{margin-left:8px}
+@media (max-width:380px){.lang-switch a{padding:5px 8px;font-size:.82rem}}

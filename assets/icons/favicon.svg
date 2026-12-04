@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>Pond Inlet Gospel</title>
-  <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <!-- horizon -->
-    <path d="M6 46H58"/>
-    <!-- mountains -->
-    <path d="M10 46 24 26 34 38 44 20 54 46"/>
-    <!-- simple cross -->
-    <path d="M30 18V34"/>
-    <path d="M24 24H36"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><!-- High Arctic Good News icon. Built and maintained by From Gravel Hill Enterprises, https://fromgravelhill.ca/ --><title>High Arctic Good News</title><defs><clipPath id="c"><rect width="64" height="64" rx="14"/></clipPath></defs><g clip-path="url(#c)"><rect width="64" height="64" fill="#0E2A47"/><circle cx="32" cy="20" r="12" fill="#F2B544"/><path d="M0 56 Q32 50 64 56 V64 H0 Z" fill="#9FC3D8"/><rect x="28" y="15" width="8" height="8" rx="1.5" fill="#EAF4F9"/><rect x="12" y="25" width="40" height="5" rx="1.5" fill="#EAF4F9"/><rect x="24" y="32" width="16" height="7" rx="1.5" fill="#EAF4F9"/><rect x="20" y="41" width="24" height="5" rx="1.5" fill="#EAF4F9"/><rect x="21" y="48" width="7" height="9" rx="1.5" fill="#EAF4F9"/><rect x="36" y="48" width="7" height="9" rx="1.5" fill="#EAF4F9"/></g></svg>

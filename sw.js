@@ -5,7 +5,7 @@
    the background when it arrives.
    Built and maintained by From Gravel Hill Enterprises, https://fromgravelhill.ca/
    To force every visitor to refresh their saved copies, raise VERSION. */
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = "hagn-" + VERSION;
 const TIMEOUT_MS = 5000; // wait time in milliseconds before using the saved copy (5000 = 5 seconds)
 
